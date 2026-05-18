@@ -1,0 +1,27 @@
+body {background-color:bisque}
+
+#Logo {float:left;}
+#icons {float:right;}
+#words {clear:both;}
+#words {border-top: solid black 2px;width:900px;}
+
+#info {font-family:Arial;float:left; width:600px;}
+#Bana h1 {color:brown; border-bottom:solid black 2px;width:900px;} 
+#image img {border:solid black 2px;padding:4px 4px;}
+#info h3 {color:red;}
+#info {font-family:Arial;float:right; width:300px;}
+#words a {margin:10px}
+
+#footer {clear:both;}
+
+#Kotak {width: 900px; background-color:white;margin:0px auto;}
+
+#words a:hover {color:red}
+#words a{color:black; text-decoration-line:none;}
+#words a:visited {color:black}
+
+#service1 {float:left; width:250px; background-color:grey;margin-right:30px;}
+#service2 {float:left; width:250px; background-color:grey;margin-right:30px;}
+#service3 {float:left; width:250px; background-color:grey;margin-right:30px;}
+
+footer {clear:both; border-top: solid black 1px; margin:0px padding:0px 330px;}
